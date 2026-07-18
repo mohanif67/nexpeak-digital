@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Code, Search, LineChart, ShieldCheck, Globe, Star } from 'lucide-react';
+import { ArrowRight, Code, Search, LineChart,  Globe } from 'lucide-react';
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },

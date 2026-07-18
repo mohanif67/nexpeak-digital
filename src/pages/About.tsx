@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Award, BookOpen, Heart, Briefcase, Zap, Globe, Target } from 'lucide-react';
+import { Award, BookOpen, Briefcase, Zap, Globe, Target } from 'lucide-react';
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
